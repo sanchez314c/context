@@ -1,0 +1,29 @@
+appId: com.speedheathens.context
+productName: Context
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.*'
+  - '!{.eslintignore,.eslintrc.cjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
+  - '!{tsconfig.json,tsconfig.main.json,tsconfig.renderer.json}'
+asarUnpack:
+  - node_modules/better-sqlite3/**
+linux:
+  target:
+    - AppImage
+    - deb
+  icon: resources/icon.png
+  category: Network
+  desktop:
+    Name: Context
+    Comment: Unified Messenger
+    GenericName: Messenger
+    Categories: Network;InstantMessaging;Chat;
+  maintainer: SpeedHeathens
+appImage:
+  artifactName: Context-${version}-${arch}.AppImage
+deb:
+  artifactName: context_${version}_${arch}.deb
