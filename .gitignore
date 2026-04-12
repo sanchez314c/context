@@ -1,0 +1,10 @@
+node_modules/
+out/
+dist/
+*.db
+*.db-journal
+auth_info*/
+session/
+.env
+.env.local
+*.backup.*
