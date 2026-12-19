@@ -8,3 +8,8 @@ session/
 .env
 .env.local
 *.backup.*
+archive/
+.env.*
+!.env.example
+.venv/
+venv/
